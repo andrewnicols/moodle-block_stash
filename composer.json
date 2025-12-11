@@ -1,0 +1,8 @@
+{
+    "name": "abgreeve/moodle-block_stash",
+    "type": "moodle-block",
+    "require": {
+        "fmcorz/moodle-availability_stash": "dev-moodleComposed",
+        "abgreeve/moodle-filter_stash": "dev-composed"
+    }
+}
